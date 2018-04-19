@@ -5,9 +5,9 @@ Home of second generation Sprite
 ## Lambda
 
 - lambda calculus
-- aws lambda
-- sprite aws lambda
-- python lambda
+- aws lambda service
+- sprite lambda function (on aws)
+- python lambdas
 
 ## Serverless
 
