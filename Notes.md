@@ -25,4 +25,5 @@ Home of second generation Sprite
 - Distributed cluster parallelism on multiple node
 - *new* Distributed lambda parallelism
 
+### Cost
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSaO64hcpcOclI5svQ4xj6hGWtQivYo-XuokBTN9i_Tr8Sa42VAVhTdx6Q6GjY6qftAdF2onylrq_Bt/pub?w=960&h=720)
