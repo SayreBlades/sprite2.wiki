@@ -17,6 +17,6 @@ Home of second generation Sprite
 
 - consider for problems when more memory/cores will solve your problem
 
-### Dask Schedulers
+### Schedulers
 
-- ![](https://dask.pydata.org/en/latest/_images/collections-schedulers.png)
+![](https://dask.pydata.org/en/latest/_images/collections-schedulers.png)
