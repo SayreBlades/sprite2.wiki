@@ -13,6 +13,13 @@ Home of second generation Sprite
 
 - Serverless does not mean stateles
 
+## Analytics
+
+- Spark requires significant operational overhead
+- Redshift, Big Query have significant cost
+
+![](https://ibb.co/cAWrSS)
+
 ## Dask
 
 ![](https://dask.pydata.org/en/latest/_images/collections-schedulers.png)
