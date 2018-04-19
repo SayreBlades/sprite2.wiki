@@ -6,8 +6,12 @@ Home of second generation Sprite
 
 - lambda calculus
 - aws lambda
-- sprite lambda
+- sprite aws lambda
 - python lambda
+
+## Serverless
+
+- Serverless does not mean stateles
 
 ## Dask
 
