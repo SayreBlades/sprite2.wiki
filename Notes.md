@@ -18,7 +18,7 @@ Home of second generation Sprite
 - Spark requires significant operational overhead
 - Redshift, Big Query have significant cost
 
-![](https://ibb.co/cAWrSS)
+![](https://image.ibb.co/erpNZ7/Screen_Shot_2018_04_19_at_2_10_19_AM.png)
 
 ## Dask
 
